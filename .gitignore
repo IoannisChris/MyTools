@@ -1,0 +1,25 @@
+# --- Security & Credentials (ΠΟΛΥ ΣΗΜΑΝΤΙΚΟ) ---
+# Αρχεία που περιέχουν κωδικούς και κλειδιά της Google
+credentials.json
+token.json
+client_secret*.json
+.env
+
+# --- Python & Environments ---
+__pycache__/
+*.pyc
+.venv/
+env/
+venv/
+.python-version
+
+# --- IDE & OS Files ---
+.vscode/
+.cursor/
+.DS_Store
+Thumbs.db
+
+# --- Logs & Temporaries ---
+*.log
+tmp/
+temp/
